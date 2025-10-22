@@ -1,0 +1,6 @@
+**Senior Test Engineer (Autonomous Trucks) — Targeted Bullets**
+- CDL-A licensed engineer bridging vehicle operations with autonomy validation; designs realistic highway test scenarios and safety-first procedures.
+- Develops and executes vehicle-level V&V plans across ODD boundaries; builds reusable Python tooling for log parsing, KPIs, and regression tracking.
+- Performs root-cause analysis across perception → planning → control; consolidates defects with supporting logs, plots, and reproducible scripts.
+- Partners with mechanical/electrical/software teams to define quantifiable metrics (AEB, lane keeping, fallback) and validate against system requirements.
+- Contributes to simulation-to-road fidelity by curating corner cases and documenting best practices for test engineers.
